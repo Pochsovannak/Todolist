@@ -57,7 +57,7 @@ class ApiService {
         return true;
       }
     } catch (_) {
-      // ignore
+      
     }
     return false;
   }
